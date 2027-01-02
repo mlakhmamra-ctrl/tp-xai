@@ -11,4 +11,4 @@ Manal Lakhmamra
 | [LIME-Texte](LIME-Texte/) | LIME sur les questions Quora |
 | [Interpretabilite-LLM](Interpretabilite-LLM/) | LIME comparé à l'attention sur Qwen2.5-0.5B |
 
-Les notebooks sont prévus pour Google Colab ; certains sont fournis sans sorties. Les clés d'API sont remplacées par `VOTRE_CLE_...` : mettez les vôtres pour relancer. Les jeux de données ne sont pas inclus.
+Les notebooks sont prévus pour Google Colab, avec leurs sorties. Les clés d'API sont remplacées par `VOTRE_CLE_...` : mettez les vôtres pour relancer. Les jeux de données ne sont pas inclus.
